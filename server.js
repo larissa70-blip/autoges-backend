@@ -45,7 +45,7 @@ app.use('/api/moniteurs', moniteurRouter);
 // ---- Route de test ----
 app.get('/api', (req, res) => {
   res.json({
-    message: 'API AutoÉcole La Réussite — Douala 🇨🇲',
+    message: 'API AutoGes — Douala ',
     version: '2.0.0',
     status: 'OK',
   });
@@ -59,5 +59,5 @@ app.use((req, res) => {
 // ---- Démarrage ----
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
-  console.log(`🚀 Serveur démarré sur le port ${PORT}`);
+  console.log(` Serveur démarré sur le port ${PORT}`);
 });
