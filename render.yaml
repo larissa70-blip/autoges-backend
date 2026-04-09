@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: autoecole-admin-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DB_HOST
+        value: YOUR_MYSQL_HOST
+      - key: DB_PORT
+        value: 3306
+      - key: DB_USER
+        value: YOUR_DB_USER
+      - key: DB_PASSWORD
+        value: YOUR_DB_PASSWORD
+      - key: DB_NAME
+        value: autoecole_db
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FRONTEND_URL
+        value: https://YOUR_VERCEL_APP.vercel.app
